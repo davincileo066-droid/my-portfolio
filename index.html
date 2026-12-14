@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Personal Portfolio</title>
+  <meta name="description" content="A personal portfolio introducing who I am, my hobbies, my skills, and how to contact me." />
+ 
+  <!-- Fonts (needs internet; the site still works with fallback fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet" />
+ 
+  <link rel="stylesheet" href="styke.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+ 
+  <!-- ================= NAVIGATION ================= -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo" aria-label="Go to home">
+      <!-- EDIT: put your first name here (keep the dot) -->
+      <span>Davinci.</span>
+    </a>
+ 
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+ 
+    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#hobbies" class="nav-link">Hobbies</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+ 
+  <main>
+ 
+    <!-- ================= HOME ================= -->
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+ 
+        <div class="hero-text">
+          <p class="welcome">Welcome</p>
+          <!-- EDIT: replace [Abuat Alwallid!] with your name -->
+          <h1 class="hero-title">Hello Everyone, I'm <span class="accent">[Abuat Alwallid!]</span></h1>
+ 
+          <p class="hero-intro">
+            I'm someone who prefers to keep my personal life private. I have a few friends, and although my circle is small, I appreciate the people who are part of my life. I'm also proud of my family because they are one of my biggest motivations to keep learning, growing, and becoming a better person. I may still have a lot to learn, but I want to continue improving myself, achieve my goals, and make the people who matter to me proud.
+          </p>
+ 
+          <div class="info-cards">
+            <div class="info-card">
+              <!-- EDIT: your birthday, for example: January 1, 2000 -->
+              <strong>[08, 20, 2007]</strong>
+              <span>Birthday</span>
+            </div>
+            <div class="info-card">
+              <!-- EDIT: your age -->
+              <strong>[19]</strong>
+              <span>Age</span>
+            </div>
+          </div>
+ 
+          <blockquote class="motto">
+            <span class="motto-label">My motto</span>
+            <p>"What you allow is what will continue."</p>
+          </blockquote>
+ 
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Contact me</a>
+            <a href="#hobbies" class="btn btn-outline">See my hobbies</a>
+          </div>
+        </div>
+ 
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <span class="floating-badge badge-top">Gamer</span>
+ 
+            <!-- Decorative glowing eye (inline SVG, so there is no image file to break) -->
+            <img class="eye-art"src="image3.jpg" alt="my profile picture">
+ 
+            <span class="floating-badge badge-bottom">Always learning</span>
+          </div>
+        </div>
+ 
+      </div>
+    </section>
+ 
+    <!-- ================= HOBBIES ================= -->
+    <section class="section" id="hobbies">
+      <div class="container">
+        <h2 class="section-title">My Hobbies</h2>
+ 
+        <div class="card-grid cols-3">
+ 
+          <article class="card hobby-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="6.5" r="3.2" />
+                <path d="M9.4 10.6h5.2l1.5 6.2H7.9z" />
+                <rect x="6.5" y="17.2" width="11" height="2.4" rx="1.2" />
+                <rect x="5" y="19.8" width="14" height="2" rx="1" />
+              </svg>
+            </div>
+            <h3>Chess</h3>
+            <p>A strategy-based board game that develops critical thinking, patience, and decision-making.</p>
+            <ul class="tags">
+              <li>Strategy</li><li>Patience</li><li>Decisions</li>
+            </ul>
+          </article>
+ 
+          <article class="card hobby-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.5l8 3v6c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10v-6z" />
+                <path d="M12 7v9M9 10h6" />
+              </svg>
+            </div>
+            <h3>Mobile Legends</h3>
+            <p>A multiplayer online battle arena game that involves teamwork, strategy, and coordination.</p>
+            <ul class="tags">
+              <li>Teamwork</li><li>Strategy</li><li>Coordination</li>
+            </ul>
+          </article>
+ 
+          <article class="card hobby-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="7.5" />
+                <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+                <path d="M12 2v5M12 17v5M2 12h5M17 12h5" />
+              </svg>
+            </div>
+            <h3>Rules of Survival</h3>
+            <p>A battle royale survival game that involves strategy, awareness, and decision-making.</p>
+            <ul class="tags">
+              <li>Strategy</li><li>Awareness</li><li>Decisions</li>
+            </ul>
+          </article>
+ 
+        </div>
+      </div>
+    </section>
+ 
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+ 
+        <div class="card-grid cols-2">
+ 
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M8.5 13.2L7.5 22l4.5-2.5 4.5 2.5-1-8.8" />
+                </svg>
+              </div>
+              <div>
+                <h3>NC II</h3>
+                <p>Technical/vocational qualification</p>
+              </div>
+            </div>
+            <span class="level-pill">Qualification</span>
+          </article>
+ 
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 3h16l-1.5 16.5L12 21.5l-6.5-2z" fill="#e44d26" />
+                  <path d="M12 5v14.6l5.2-1.5L18.3 5z" fill="#f16529" />
+                  <text x="12" y="15.6" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="Arial, sans-serif">5</text>
+                </svg>
+              </div>
+              <div>
+                <h3>HTML</h3>
+                <p>Basic knowledge of HTML</p>
+              </div>
+            </div>
+            <div class="bar" role="img" aria-label="HTML skill level: basic, still learning">
+              <div class="bar-fill" style="--level: 35%"></div>
+            </div>
+            <span class="level-text">Basic · still learning</span>
+          </article>
+ 
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 3h16l-1.5 16.5L12 21.5l-6.5-2z" fill="#264de4" />
+                  <path d="M12 5v14.6l5.2-1.5L18.3 5z" fill="#2965f1" />
+                  <text x="12" y="15.6" text-anchor="middle" font-size="9" font-weight="800" fill="#fff" font-family="Arial, sans-serif">3</text>
+                </svg>
+              </div>
+              <div>
+                <h3>CSS</h3>
+                <p>Basic knowledge of CSS</p>
+              </div>
+            </div>
+            <div class="bar" role="img" aria-label="CSS skill level: basic, still learning">
+              <div class="bar-fill" style="--level: 35%"></div>
+            </div>
+            <span class="level-text">Basic · still learning</span>
+          </article>
+ 
+          <article class="card skill-card reveal">
+            <div class="skill-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="18" height="18" rx="2" fill="#f7df1e" />
+                  <text x="12.5" y="17.4" text-anchor="middle" font-size="9.5" font-weight="800" fill="#111" font-family="Arial, sans-serif">JS</text>
+                </svg>
+              </div>
+              <div>
+                <h3>JavaScript</h3>
+                <p>Basic knowledge of JavaScript</p>
+              </div>
+            </div>
+            <div class="bar" role="img" aria-label="JavaScript skill level: basic, still learning">
+              <div class="bar-fill" style="--level: 30%"></div>
+            </div>
+            <span class="level-text">Basic · still learning</span>
+          </article>
+ 
+        </div>
+      </div>
+    </section>
+ 
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact-wrap">
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <p class="contact-intro">If there is something you need from me contact me here</p>
+ 
+        <div class="contact-list">
+ 
+          <a class="contact-card reveal" href="#contact" data-contact="phone">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <span class="contact-text">
+              <strong>Mobile Number</strong>
+              <!-- EDIT: your mobile number -->
+              <span class="contact-value">[09945282781]</span>
+            </span>
+          </a>
+ 
+          <a class="contact-card reveal" href="#contact" data-contact="email">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+            </span>
+            <span class="contact-text">
+              <strong>Email Address</strong>
+              <!-- EDIT: your email address -->
+              <span class="contact-value">[davincileo066@gmail.com]</span>
+            </span>
+          </a>
+ 
+        </div>
+      </div>
+    </section>
+ 
+  </main>
+ 
+</body>
+</html>
